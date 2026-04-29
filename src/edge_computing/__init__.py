@@ -3,13 +3,26 @@
 
 from .edge_manager import EdgeComputingManager
 from .model_lightweight import ModelCompressor, KnowledgeDistillation
-from .inference_router import InferenceRouter
-from .model_cache import ModelCache
+from .lightweight_inference import (
+    Quantizer,
+    QuantizedTensor,
+    QuantizedModel,
+    QuantizedInferenceEngine,
+    LRUModelCache,
+    LightweightInferenceFramework
+)
+
+ModelLightweight = ModelCompressor
 
 __all__ = [
     'EdgeComputingManager',
     'ModelCompressor',
+    'ModelLightweight',
     'KnowledgeDistillation',
-    'InferenceRouter',
-    'ModelCache'
+    'Quantizer',
+    'QuantizedTensor',
+    'QuantizedModel',
+    'QuantizedInferenceEngine',
+    'LRUModelCache',
+    'LightweightInferenceFramework'
 ]

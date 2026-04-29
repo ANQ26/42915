@@ -4,13 +4,11 @@
 from .content_encoder import ContentEncoder, ContentTypeEncoder
 from .attention_weights import ContentTypeAttention, AdaptiveAttention
 from .unified_space import UnifiedFeatureSpace
-from .content_manager import ContentManager
 
 __all__ = [
     'ContentEncoder',
     'ContentTypeEncoder',
     'ContentTypeAttention',
     'AdaptiveAttention',
-    'UnifiedFeatureSpace',
-    'ContentManager'
+    'UnifiedFeatureSpace'
 ]
